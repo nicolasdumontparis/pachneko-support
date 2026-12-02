@@ -92,7 +92,10 @@ const COPY = {
   }
 };
 
-const aliases = { "fr-FR": "fr", "en-US": "en", "ja-JP": "ja", "zh-CN": "zh", "zh-Hans": "zh", "es-ES": "es", "de-DE": "de" };
+// Languages added with version 2.0 (langues_2.js): help page and the 2.0 privacy policy.
+Object.assign(COPY, window.PACHNEKO_LANGUES_2 || {});
+
+const aliases = { "fr-FR": "fr", "en-US": "en", "ja-JP": "ja", "zh-CN": "zh", "zh-Hans": "zh", "es-ES": "es", "de-DE": "de", "pt-BR": "pt", "pt-PT": "pt" };
 const params = new URLSearchParams(location.search);
 const requested = params.get("lang") || navigator.language || "en";
 let language = aliases[requested] || aliases[requested.replace("_", "-")] || requested.slice(0, 2);
@@ -101,7 +104,25 @@ if (!COPY[language]) language = "en";
 function applyLanguage(code) {
   const copy = COPY[code] || COPY.en;
   document.documentElement.lang = copy.lang;
+  document.documentElement.dir = copy.dir || "ltr";
   document.title = copy.title;
+  // A language with its own list of policy sections shows it in place of the fixed ones.
+  const fixed = document.querySelector("#policy-v1");
+  const listed = document.querySelector("#policy-2");
+  if (fixed && listed) {
+    listed.replaceChildren();
+    (copy.policy || []).forEach(([heading, text]) => {
+      const section = document.createElement("section");
+      const title = document.createElement("h2");
+      const body = document.createElement("p");
+      title.textContent = heading;
+      body.textContent = text;
+      section.append(title, body);
+      listed.append(section);
+    });
+    fixed.hidden = Boolean(copy.policy);
+    listed.hidden = !copy.policy;
+  }
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const value = copy[element.dataset.i18n];
     if (value) element.textContent = value;
