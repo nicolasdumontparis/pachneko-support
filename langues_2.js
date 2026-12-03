@@ -1,5 +1,437 @@
 // Écrit par tools/site/langues.py (dépôt du jeu) : ne pas modifier à la main.
 window.PACHNEKO_LANGUES_2 = {
+ "fr": {
+  "lang": "fr",
+  "title": "PachNeko — Assistance",
+  "aboutTitle": "À propos du jeu",
+  "helpTitle": "Besoin d’aide ?",
+  "help": "Pour toute question ou difficulté, écris à",
+  "resetTitle": "Retrouver ton achat",
+  "reset": "Dans le jeu, ouvre la pause, puis Options et Achat, et touche « Restaurer mes achats ». L’achat est lié à ton compte Apple.",
+  "offlineTitle": "Respectueux de ta vie privée",
+  "privacy": "Confidentialité",
+  "licenses": "Licences",
+  "support": "Assistance",
+  "contactTitle": "Contact",
+  "contact": "Pour toute question sur cette politique, écrivez à",
+  "tagline": "Pachinko kawaii et chats mecha",
+  "about": "Un vrai pachinko en 3D, refait de zéro : des billes, des clous, le Fever et quatre chats à adopter. 7 jours gratuits, puis un achat unique. Sans pub ni compte.",
+  "offline": "Sans pub, sans compte, sans pistage. Le jeu fonctionne hors ligne et ta progression reste sur l'appareil.",
+  "privacyTitle": "Politique de confidentialité de PachNeko",
+  "updated": "Dernière mise à jour : 25 novembre 2026 (version 2.0)",
+  "policy": [
+   [
+    "En bref",
+    "PachNeko ne collecte aucune donnée. Le jeu n'a pas de compte, pas de publicité, pas de mesure d'audience ni de traceur, et il fonctionne sans Internet. Rien de ce que vous faites dans le jeu ne nous est envoyé."
+   ],
+   [
+    "Ce qui reste sur votre appareil",
+    "Le jeu garde, dans son propre espace sur l'appareil : votre progression (billes, chats, records, partie en cours), vos réglages (son, vibrations, langue, flashs réduits), et l'état de l'essai gratuit et de l'achat. Il lit la langue de l'appareil pour choisir la sienne. Si vous aviez la version 1 de PachNeko, le jeu relit une fois sa sauvegarde, sur l'appareil, pour vous rendre vos chats. Ces données ne quittent pas l'appareil. Elles peuvent faire partie des sauvegardes de l'appareil que vous faites avec Apple (iCloud ou ordinateur) ; nous n'y avons pas accès."
+   ],
+   [
+    "L'essai gratuit de 7 jours",
+    "Pour compter les jours, la date du premier lancement est gardée dans le Trousseau de l'appareil (l'endroit protégé où iOS range les mots de passe). Elle y reste si vous supprimez le jeu, pour qu'une nouvelle installation ne recommence pas l'essai. C'est seulement une date, et elle ne quitte pas l'appareil."
+   ],
+   [
+    "L'achat",
+    "Le jeu se débloque par un achat unique sur l'App Store. C'est Apple qui traite le paiement : nous ne recevons ni votre nom, ni votre moyen de paiement, ni aucune information sur vous. Le jeu retient seulement s'il est débloqué. Sur l'appareil d'un enfant, les réglages d'Apple (Temps d'écran, Demander l'autorisation d'acheter) s'appliquent à cet achat comme aux autres."
+   ],
+   [
+    "Services d'autres entreprises",
+    "Le jeu n'en contient aucun : ni publicité, ni statistiques, ni réseau social. Son seul lien vers l'extérieur ouvre cette page dans votre navigateur. Ce site est hébergé par GitHub Pages ; comme tout hébergeur, GitHub reçoit l'adresse de connexion de qui l'ouvre. Nous n'y ajoutons ni cookie ni mesure d'audience."
+   ],
+   [
+    "Enfants",
+    "PachNeko imite une machine de pachinko japonaise, avec des chats : c'est un jeu de hasard, sans argent réel. Les billes ne s'achètent pas avec de l'argent et ne s'échangent contre rien de réel ; elles ne servent que dans le jeu. Il n'y a rien de réel à gagner : les lots sont des objets du jeu, pour les chats. Le jeu ne demande et ne recueille aucune information sur la personne qui joue. La classe d'âge est celle indiquée sur l'App Store."
+   ],
+   [
+    "Effacer vos données",
+    "Supprimer le jeu efface tout ce qu'il a gardé, sauf la date du premier lancement dans le Trousseau, qui disparaît quand l'appareil est réinitialisé. Le jeu n'a pas de bouton pour tout effacer."
+   ],
+   [
+    "Changements",
+    "Si le jeu change sa façon de traiter vos données, cette page sera mise à jour avant, avec sa date."
+   ]
+  ]
+ },
+ "en": {
+  "lang": "en",
+  "title": "PachNeko — Support",
+  "aboutTitle": "About the game",
+  "helpTitle": "Need help?",
+  "help": "For any question or problem, email",
+  "resetTitle": "Get your purchase back",
+  "reset": "In the game, open the pause menu, then Options and Purchase, and tap “Restore purchases”. The purchase is tied to your Apple account.",
+  "offlineTitle": "Built for privacy",
+  "privacy": "Privacy",
+  "licenses": "Licenses",
+  "support": "Support",
+  "contactTitle": "Contact",
+  "contact": "For any question about this policy, email",
+  "tagline": "Kawaii pachinko & mecha cats",
+  "about": "A real 3D pachinko, rebuilt from scratch: balls, pins, Fever and four cats to adopt. Free for 7 days, then a one-time unlock. No ads, no account.",
+  "offline": "No ads, no account, no tracking. The game works offline and your progress stays on your device.",
+  "privacyTitle": "PachNeko Privacy Policy",
+  "updated": "Last updated: November 25, 2026 (version 2.0)",
+  "policy": [
+   [
+    "In short",
+    "PachNeko collects no data. The game has no account, no ads, no analytics and no tracking, and it works without the Internet. Nothing you do in the game is sent to us."
+   ],
+   [
+    "What stays on your device",
+    "The game keeps, in its own space on the device: your progress (balls, cats, records, the game in progress), your settings (sound, vibration, language, reduced flashes), and the state of the free trial and of the purchase. It reads the device language to choose its own. If you had version 1 of PachNeko, the game reads its save once, on the device, to give you back your cats. This data does not leave the device. It may be part of the device backups you make with Apple (iCloud or a computer); we have no access to them."
+   ],
+   [
+    "The 7-day free trial",
+    "To count the days, the date of first launch is kept in the device's Keychain (the protected place where iOS stores passwords). It stays there if you delete the game, so that reinstalling does not restart the trial. It is only a date, and it does not leave the device."
+   ],
+   [
+    "The purchase",
+    "The game is unlocked by a one-time purchase on the App Store. Apple handles the payment: we receive neither your name, nor your payment method, nor any information about you. The game only remembers whether it is unlocked. On a child's device, Apple's settings (Screen Time, Ask to Buy) apply to this purchase like any other."
+   ],
+   [
+    "Services from other companies",
+    "The game contains none: no ads, no analytics, no social network. Its only link to the outside opens this page in your browser. This site is hosted by GitHub Pages; like any host, GitHub receives the connection address of whoever opens it. We add no cookies and no analytics."
+   ],
+   [
+    "Children",
+    "PachNeko imitates a Japanese pachinko machine, with cats: it is a game of chance, without real money. Balls cannot be bought with money and cannot be exchanged for anything real; they are only used in the game. There is nothing real to win: the prizes are in-game items for the cats. The game does not ask for or collect any information about the person playing. The age rating is the one shown on the App Store."
+   ],
+   [
+    "Deleting your data",
+    "Deleting the game erases everything it kept, except the date of first launch in the Keychain, which goes away when the device is reset. The game has no button to erase everything."
+   ],
+   [
+    "Changes",
+    "If the game changes the way it handles your data, this page will be updated first, with its date."
+   ]
+  ]
+ },
+ "ja": {
+  "lang": "ja",
+  "title": "PachNeko — サポート",
+  "aboutTitle": "ゲームについて",
+  "helpTitle": "お問い合わせ",
+  "help": "ご質問や不具合については、こちらへメールしてください：",
+  "resetTitle": "購入を復元するには",
+  "reset": "ゲーム内でポーズを開き、「オプション」→「購入」と進んで「購入を復元」をタップしてください。購入はお使いのApple IDに紐づいています。",
+  "offlineTitle": "プライバシーを尊重",
+  "privacy": "プライバシー",
+  "licenses": "ライセンス",
+  "support": "サポート",
+  "contactTitle": "連絡先",
+  "contact": "本ポリシーに関するお問い合わせ：",
+  "tagline": "ネコメカのかわいいパチンコ",
+  "about": "ゼロから作り直した本格3Dパチンコ。玉、釘、FEVER、そしてお迎えできる4匹のネコ。7日間無料、その後は買い切り。広告なし、アカウント不要。",
+  "offline": "広告なし、アカウントなし、トラッキングなし。オフラインで遊べ、進行状況は端末に保存されます。",
+  "privacyTitle": "PachNeko プライバシーポリシー",
+  "updated": "最終更新日：2026年11月25日（バージョン 2.0）",
+  "policy": [
+   [
+    "まとめ",
+    "PachNeko はデータを一切収集しません。アカウント、広告、アクセス解析、トラッキングはなく、インターネットなしで遊べます。ゲーム内でのあなたの行動が私たちに送られることはありません。"
+   ],
+   [
+    "端末に残るもの",
+    "ゲームは端末内の専用の場所に、次のものを保存します：進行状況（玉、ネコ、記録、プレイ中のゲーム）、設定（サウンド、振動、言語、フラッシュを減らす）、無料体験と購入の状態。表示する言語を選ぶために、端末の言語設定を読みます。PachNeko のバージョン 1 を遊んでいた場合は、ネコを引き継ぐために、その保存データを端末内で一度だけ読みます。これらのデータが端末の外に出ることはありません。あなたが Apple で作る端末のバックアップ（iCloud またはコンピュータ）に含まれることがありますが、私たちはそれにアクセスできません。"
+   ],
+   [
+    "7日間の無料体験",
+    "日数を数えるために、最初に起動した日付を端末のキーチェーン（iOS がパスワードを保管する保護された場所）に保存します。再インストールで体験期間がやり直しにならないよう、ゲームを削除してもこの日付は残ります。保存されるのは日付だけで、端末の外には出ません。"
+   ],
+   [
+    "購入",
+    "ゲームは App Store での一度きりの購入で解除されます。支払いは Apple が処理します。私たちがあなたの名前、支払い方法、その他あなたに関する情報を受け取ることはありません。ゲームが覚えているのは、解除済みかどうかだけです。お子さまの端末では、Apple の設定（スクリーンタイム、承認と購入のリクエスト）がほかの購入と同じようにこの購入にも適用されます。"
+   ],
+   [
+    "他社のサービス",
+    "ゲームには他社のサービスは一切含まれていません。広告も、統計も、SNS もありません。外部へのリンクは、このページをブラウザで開くものひとつだけです。このサイトは GitHub Pages でホストされています。ほかのホスティングと同様に、GitHub はページを開いた人の接続アドレスを受け取ります。私たちは Cookie もアクセス解析も追加していません。"
+   ],
+   [
+    "お子さまについて",
+    "PachNeko はネコたちが登場する日本のパチンコ台をまねたゲームで、本物のお金を使わない運のゲームです。玉はお金で買うことができず、現実の何かと交換することもできません。ゲームの中でだけ使います。現実の賞品や賞金はありません。景品はネコたちのための、ゲームの中のアイテムです。ゲームは遊ぶ人についての情報を求めることも、集めることもありません。年齢区分は App Store に表示されているとおりです。"
+   ],
+   [
+    "データの消去",
+    "ゲームを削除すると、保存したものはすべて消えます。ただし、キーチェーンに保存した最初の起動日だけは残り、端末をリセットすると消えます。ゲームにはすべてを消去するボタンはありません。"
+   ],
+   [
+    "変更について",
+    "データの扱い方を変える場合は、その前にこのページを日付とともに更新します。"
+   ]
+  ]
+ },
+ "zh": {
+  "lang": "zh-Hans",
+  "title": "PachNeko — 支持",
+  "aboutTitle": "关于游戏",
+  "helpTitle": "需要帮助？",
+  "help": "如有疑问或遇到问题，请发送邮件至",
+  "resetTitle": "恢复购买",
+  "reset": "在游戏中打开暂停，依次进入“选项”和“购买”，然后点按“恢复购买”。购买与 Apple 账户绑定。",
+  "offlineTitle": "尊重隐私",
+  "privacy": "隐私",
+  "licenses": "许可",
+  "support": "支持",
+  "contactTitle": "联系我们",
+  "contact": "如对本政策有疑问，请发送邮件至",
+  "tagline": "机甲猫可爱柏青哥",
+  "about": "从零重制的真实3D柏青哥：弹珠、钉子、FEVER，还有四只可以收养的猫咪。免费畅玩7天，之后一次性买断。无广告，无需账号。",
+  "offline": "无广告、无账号、无追踪。可离线游玩，进度保存在设备上。",
+  "privacyTitle": "PachNeko 隐私政策",
+  "updated": "最后更新：2026年11月25日（2.0 版）",
+  "policy": [
+   [
+    "简而言之",
+    "PachNeko 不收集任何数据。游戏没有账户、没有广告、没有流量统计，也没有跟踪，不联网也能玩。您在游戏中的任何操作都不会发送给我们。"
+   ],
+   [
+    "留在您设备上的内容",
+    "游戏在设备上自己的空间里保存：您的进度（弹珠、猫咪、纪录、正在进行的游戏）、您的设置（声音、振动、语言、减少闪光），以及免费试用和购买的状态。游戏会读取设备的语言，以选择自己的显示语言。如果您玩过 PachNeko 第 1版，游戏会在设备上读取一次它的存档，把您的猫咪还给您。这些数据不会离开设备。它们可能包含在您通过 Apple 进行的设备备份中（iCloud 或电脑），我们无法访问这些备份。"
+   ],
+   [
+    "7 天免费试用",
+    "为了计算天数，首次启动的日期保存在设备的钥匙串中（iOS 存放密码的受保护位置）。即使删除游戏，这个日期也会保留，这样重新安装不会重新开始试用。它只是一个日期，不会离开设备。"
+   ],
+   [
+    "购买",
+    "游戏通过 App Store 的一次性购买解锁。付款由 Apple 处理：我们不会收到您的姓名、付款方式或任何关于您的信息。游戏只记住是否已解锁。在孩子的设备上，Apple 的设置（屏幕使用时间、购买前询问）同样适用于这次购买。"
+   ],
+   [
+    "其他公司的服务",
+    "游戏中没有任何其他公司的服务：没有广告、没有统计、没有社交网络。游戏唯一的外部链接会在浏览器中打开本页面。本网站托管在 GitHub Pages 上；与所有托管服务一样，GitHub 会收到打开网页者的连接地址。我们不添加 Cookie，也不进行流量统计。"
+   ],
+   [
+    "儿童",
+    "PachNeko 模仿一台有猫咪的日本弹珠机：这是一款碰运气的游戏，不涉及真钱。弹珠不能用钱购买，也不能兑换任何真实的东西，只在游戏中使用。没有真实的奖品或奖金：奖品只是游戏里给猫咪的物品。游戏不会询问或收集任何关于玩家的信息。年龄分级以 App Store 上显示的为准。"
+   ],
+   [
+    "删除您的数据",
+    "删除游戏会清除它保存的所有内容，只有钥匙串中的首次启动日期除外；该日期会在设备重置时消失。游戏没有一键清除全部内容的按钮。"
+   ],
+   [
+    "变更",
+    "如果游戏改变处理您数据的方式，我们会事先更新本页面，并注明日期。"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "lang": "zh-Hant",
+  "title": "PachNeko — 支援",
+  "aboutTitle": "關於遊戲",
+  "helpTitle": "需要協助？",
+  "help": "如有疑問或遇到問題，請寄電子郵件至",
+  "resetTitle": "恢復購買",
+  "reset": "在遊戲中開啟暫停，依序進入「選項」和「購買」，然後點一下「恢復購買」。購買與 Apple 帳戶綁定。",
+  "offlineTitle": "尊重隱私",
+  "privacy": "隱私權",
+  "licenses": "授權",
+  "support": "支援",
+  "contactTitle": "聯絡我們",
+  "contact": "如對本政策有疑問，請寄電子郵件至",
+  "tagline": "機甲貓可愛柏青哥",
+  "about": "從零重製的真實3D柏青哥：彈珠、釘子、FEVER，還有四隻可以收養的貓咪。免費暢玩7天，之後一次性買斷。無廣告，無需帳號。",
+  "offline": "無廣告、無帳號、無追蹤。可離線遊玩，進度儲存在裝置上。",
+  "privacyTitle": "PachNeko 隱私權政策",
+  "updated": "最後更新：2026年11月25日（2.0 版）",
+  "policy": [
+   [
+    "簡單來說",
+    "PachNeko 不收集任何資料。遊戲沒有帳號、沒有廣告、沒有流量分析，也沒有追蹤，不連網也能玩。您在遊戲中的任何操作都不會傳送給我們。"
+   ],
+   [
+    "留在您裝置上的內容",
+    "遊戲在裝置上自己的空間裡保存：您的進度（彈珠、貓咪、紀錄、進行中的遊戲）、您的設定（聲音、震動、語言、減少閃光），以及免費試用和購買的狀態。遊戲會讀取裝置的語言，以選擇自己的顯示語言。如果您玩過 PachNeko 第 1版，遊戲會在裝置上讀取一次它的存檔，把您的貓咪還給您。這些資料不會離開裝置。它們可能包含在您透過 Apple 進行的裝置備份中（iCloud 或電腦），我們無法存取這些備份。"
+   ],
+   [
+    "7 天免費試用",
+    "為了計算天數，首次啟動的日期保存在裝置的鑰匙圈中（iOS 存放密碼的受保護位置）。即使刪除遊戲，這個日期也會保留，這樣重新安裝不會重新開始試用。它只是一個日期，不會離開裝置。"
+   ],
+   [
+    "購買",
+    "遊戲透過 App Store 的一次性購買解鎖。付款由 Apple 處理：我們不會收到您的姓名、付款方式或任何關於您的資訊。遊戲只記住是否已解鎖。在孩子的裝置上，Apple 的設定（螢幕使用時間、購買前詢問）同樣適用於這次購買。"
+   ],
+   [
+    "其他公司的服務",
+    "遊戲中沒有任何其他公司的服務：沒有廣告、沒有統計、沒有社群網路。遊戲唯一的外部連結會在瀏覽器中開啟本頁面。本網站託管於 GitHub Pages；與所有託管服務一樣，GitHub 會收到開啟網頁者的連線位址。我們不加入 Cookie，也不進行流量分析。"
+   ],
+   [
+    "兒童",
+    "PachNeko 模仿一台有貓咪的日本柏青哥機台：這是一款碰運氣的遊戲，不涉及真錢。彈珠不能用錢購買，也不能兌換任何真實的東西，只在遊戲中使用。沒有真實的獎品或獎金：獎品只是遊戲裡給貓咪的物品。遊戲不會詢問或收集任何關於玩家的資訊。年齡分級以 App Store 上顯示的為準。"
+   ],
+   [
+    "刪除您的資料",
+    "刪除遊戲會清除它保存的所有內容，只有鑰匙圈中的首次啟動日期除外；該日期會在裝置重置時消失。遊戲沒有一鍵清除全部內容的按鈕。"
+   ],
+   [
+    "變更",
+    "如果遊戲改變處理您資料的方式，我們會事先更新本頁面，並註明日期。"
+   ]
+  ]
+ },
+ "es": {
+  "lang": "es",
+  "title": "PachNeko — Soporte",
+  "aboutTitle": "Acerca del juego",
+  "helpTitle": "¿Necesitas ayuda?",
+  "help": "Para cualquier duda o problema, escribe a",
+  "resetTitle": "Recuperar tu compra",
+  "reset": "En el juego, abre la pausa, luego Opciones y Compra, y toca «Restaurar compras». La compra está vinculada a tu cuenta de Apple.",
+  "offlineTitle": "Respeta tu privacidad",
+  "privacy": "Privacidad",
+  "licenses": "Licencias",
+  "support": "Soporte",
+  "contactTitle": "Contacto",
+  "contact": "Para cualquier duda sobre esta política, escribe a",
+  "tagline": "Pachinko kawaii y gatos mecha",
+  "about": "Un pachinko de verdad en 3D, rehecho desde cero: bolas, clavos, Fever y cuatro gatos que adoptar. 7 días gratis y luego una compra única. Sin anuncios ni cuenta.",
+  "offline": "Sin anuncios, sin cuenta, sin rastreo. El juego funciona sin conexión y tu progreso se queda en tu dispositivo.",
+  "privacyTitle": "Política de privacidad de PachNeko",
+  "updated": "Última actualización: 25 de noviembre de 2026 (versión 2.0)",
+  "policy": [
+   [
+    "En resumen",
+    "PachNeko no recoge ningún dato. El juego no tiene cuenta, ni publicidad, ni medición de audiencia, ni rastreo, y funciona sin Internet. Nada de lo que haces en el juego se nos envía."
+   ],
+   [
+    "Lo que se queda en tu dispositivo",
+    "El juego guarda, en su propio espacio del dispositivo: tu progreso (bolas, gatos, récords, partida en curso), tus ajustes (sonido, vibración, idioma, destellos reducidos) y el estado de la prueba gratuita y de la compra. Lee el idioma del dispositivo para elegir el suyo. Si tenías la versión 1 de PachNeko, el juego lee una vez su partida guardada, en el dispositivo, para devolverte tus gatos. Estos datos no salen del dispositivo. Pueden formar parte de las copias de seguridad del dispositivo que haces con Apple (iCloud u ordenador); no tenemos acceso a ellas."
+   ],
+   [
+    "La prueba gratuita de 7 días",
+    "Para contar los días, la fecha del primer inicio se guarda en el llavero del dispositivo (el lugar protegido donde iOS guarda las contraseñas). Se queda ahí si borras el juego, para que una nueva instalación no reinicie la prueba. Es solo una fecha, y no sale del dispositivo."
+   ],
+   [
+    "La compra",
+    "El juego se desbloquea con una única compra en el App Store. Apple gestiona el pago: no recibimos ni tu nombre, ni tu medio de pago, ni ninguna información sobre ti. El juego solo recuerda si está desbloqueado. En el dispositivo de un niño, los ajustes de Apple (Tiempo de uso, Solicitar la compra) se aplican a esta compra como a cualquier otra."
+   ],
+   [
+    "Servicios de otras empresas",
+    "El juego no contiene ninguno: ni publicidad, ni estadísticas, ni red social. Su único enlace al exterior abre esta página en tu navegador. Este sitio está alojado en GitHub Pages; como cualquier alojamiento, GitHub recibe la dirección de conexión de quien lo abre. No añadimos cookies ni medición de audiencia."
+   ],
+   [
+    "Niños",
+    "PachNeko imita una máquina de pachinko japonesa, con gatos: es un juego de azar, sin dinero real. Las bolas no se compran con dinero y no se cambian por nada real; solo sirven dentro del juego. No hay nada real que ganar: los premios son objetos del juego, para los gatos. El juego no pide ni recoge ninguna información sobre la persona que juega. La clasificación por edad es la que indica el App Store."
+   ],
+   [
+    "Borrar tus datos",
+    "Borrar el juego elimina todo lo que guardó, salvo la fecha del primer inicio en el llavero, que desaparece cuando se restablece el dispositivo. El juego no tiene un botón para borrarlo todo."
+   ],
+   [
+    "Cambios",
+    "Si el juego cambia la forma en que trata tus datos, esta página se actualizará antes, con su fecha."
+   ]
+  ]
+ },
+ "it": {
+  "lang": "it",
+  "title": "PachNeko — Assistenza",
+  "aboutTitle": "Il gioco",
+  "helpTitle": "Serve aiuto?",
+  "help": "Per domande o problemi, scrivi a",
+  "resetTitle": "Recuperare l’acquisto",
+  "reset": "Nel gioco, apri la pausa, poi Opzioni e Acquisto, e tocca «Ripristina acquisti». L’acquisto è legato al tuo account Apple.",
+  "offlineTitle": "Rispetta la tua privacy",
+  "privacy": "Privacy",
+  "licenses": "Licenze",
+  "support": "Assistenza",
+  "contactTitle": "Contatti",
+  "contact": "Per domande su questa informativa, scrivi a",
+  "tagline": "Pachinko kawaii e gatti mecha",
+  "about": "Un vero pachinko in 3D, rifatto da zero: palline, chiodi, Fever e quattro gatti da adottare. Gratis per 7 giorni, poi un acquisto unico. Niente pubblicità né account.",
+  "offline": "Niente pubblicità, niente account, niente tracciamento. Il gioco funziona offline e i tuoi progressi restano sul dispositivo.",
+  "privacyTitle": "Informativa sulla privacy di PachNeko",
+  "updated": "Ultimo aggiornamento: 25 novembre 2026 (versione 2.0)",
+  "policy": [
+   [
+    "In breve",
+    "PachNeko non raccoglie alcun dato. Il gioco non ha account, né pubblicità, né misurazione del pubblico, né tracciamento, e funziona senza Internet. Niente di ciò che fai nel gioco ci viene inviato."
+   ],
+   [
+    "Cosa resta sul tuo dispositivo",
+    "Il gioco conserva, nel proprio spazio sul dispositivo: i tuoi progressi (biglie, gatti, record, partita in corso), le tue impostazioni (suono, vibrazione, lingua, lampi ridotti) e lo stato della prova gratuita e dell'acquisto. Legge la lingua del dispositivo per scegliere la propria. Se avevi la versione 1 di PachNeko, il gioco rilegge una volta il suo salvataggio, sul dispositivo, per restituirti i tuoi gatti. Questi dati non lasciano il dispositivo. Possono far parte dei backup del dispositivo che fai con Apple (iCloud o computer); noi non vi abbiamo accesso."
+   ],
+   [
+    "La prova gratuita di 7 giorni",
+    "Per contare i giorni, la data del primo avvio è conservata nel Portachiavi del dispositivo (il luogo protetto dove iOS conserva le password). Resta lì se elimini il gioco, così una nuova installazione non fa ripartire la prova. È solo una data, e non lascia il dispositivo."
+   ],
+   [
+    "L'acquisto",
+    "Il gioco si sblocca con un unico acquisto sull'App Store. È Apple a gestire il pagamento: non riceviamo né il tuo nome, né il tuo metodo di pagamento, né alcuna informazione su di te. Il gioco ricorda soltanto se è sbloccato. Sul dispositivo di un bambino, le impostazioni di Apple (Tempo di utilizzo, Chiedi di acquistare) valgono per questo acquisto come per ogni altro."
+   ],
+   [
+    "Servizi di altre aziende",
+    "Il gioco non ne contiene: né pubblicità, né statistiche, né social network. Il suo unico collegamento verso l'esterno apre questa pagina nel tuo browser. Questo sito è ospitato da GitHub Pages; come ogni servizio di hosting, GitHub riceve l'indirizzo di connessione di chi lo apre. Non aggiungiamo cookie né misurazione del pubblico."
+   ],
+   [
+    "Bambini",
+    "PachNeko imita una macchina da pachinko giapponese, con dei gatti: è un gioco di fortuna, senza denaro reale. Le biglie non si comprano con denaro e non si scambiano con nulla di reale; servono solo nel gioco. Non c'è nulla di reale da vincere: i premi sono oggetti del gioco, per i gatti. Il gioco non chiede né raccoglie alcuna informazione sulla persona che gioca. La classificazione per età è quella indicata sull'App Store."
+   ],
+   [
+    "Cancellare i tuoi dati",
+    "Eliminare il gioco cancella tutto ciò che ha conservato, tranne la data del primo avvio nel Portachiavi, che scompare quando il dispositivo viene inizializzato. Il gioco non ha un pulsante per cancellare tutto."
+   ],
+   [
+    "Modifiche",
+    "Se il gioco cambia il modo in cui tratta i tuoi dati, questa pagina sarà aggiornata prima, con la sua data."
+   ]
+  ]
+ },
+ "de": {
+  "lang": "de",
+  "title": "PachNeko — Support",
+  "aboutTitle": "Über das Spiel",
+  "helpTitle": "Brauchst du Hilfe?",
+  "help": "Bei Fragen oder Problemen schreib an",
+  "resetTitle": "Kauf wiederherstellen",
+  "reset": "Öffne im Spiel die Pause, dann „Optionen“ und „Kauf“, und tippe auf „Käufe wiederherstellen“. Der Kauf ist mit deinem Apple-Account verknüpft.",
+  "offlineTitle": "Datenschutzfreundlich",
+  "privacy": "Datenschutz",
+  "licenses": "Lizenzen",
+  "support": "Support",
+  "contactTitle": "Kontakt",
+  "contact": "Bei Fragen zu dieser Erklärung schreib an",
+  "tagline": "Kawaii-Pachinko & Mecha-Katzen",
+  "about": "Ein echtes 3D-Pachinko, von Grund auf neu: Kugeln, Nägel, Fever und vier Katzen zum Adoptieren. 7 Tage gratis, dann ein einmaliger Kauf. Ohne Werbung, ohne Konto.",
+  "offline": "Keine Werbung, kein Konto, kein Tracking. Das Spiel läuft offline, und dein Fortschritt bleibt auf deinem Gerät.",
+  "privacyTitle": "Datenschutzerklärung von PachNeko",
+  "updated": "Zuletzt aktualisiert: 25. November 2026 (Version 2.0)",
+  "policy": [
+   [
+    "Kurz gesagt",
+    "PachNeko erhebt keine Daten. Das Spiel hat kein Konto, keine Werbung, keine Reichweitenmessung und kein Tracking, und es funktioniert ohne Internet. Nichts von dem, was du im Spiel tust, wird an uns gesendet."
+   ],
+   [
+    "Was auf deinem Gerät bleibt",
+    "Das Spiel speichert in seinem eigenen Bereich auf dem Gerät: deinen Fortschritt (Kugeln, Katzen, Rekorde, laufendes Spiel), deine Einstellungen (Ton, Vibration, Sprache, weniger Blitze) und den Stand der kostenlosen Testphase und des Kaufs. Es liest die Sprache des Geräts, um seine eigene zu wählen. Wenn du Version 1 von PachNeko hattest, liest das Spiel deren Spielstand einmal auf dem Gerät, um dir deine Katzen zurückzugeben. Diese Daten verlassen das Gerät nicht. Sie können Teil der Gerätesicherungen sein, die du mit Apple machst (iCloud oder Computer); wir haben keinen Zugriff darauf."
+   ],
+   [
+    "Die kostenlose Testphase von 7 Tagen",
+    "Um die Tage zu zählen, wird das Datum des ersten Starts im Schlüsselbund des Geräts gespeichert (dem geschützten Ort, an dem iOS Passwörter aufbewahrt). Es bleibt dort, wenn du das Spiel löschst, damit eine neue Installation die Testphase nicht neu startet. Es ist nur ein Datum, und es verlässt das Gerät nicht."
+   ],
+   [
+    "Der Kauf",
+    "Das Spiel wird durch einen einmaligen Kauf im App Store freigeschaltet. Apple wickelt die Zahlung ab: Wir erhalten weder deinen Namen noch dein Zahlungsmittel noch irgendeine Information über dich. Das Spiel merkt sich nur, ob es freigeschaltet ist. Auf dem Gerät eines Kindes gelten Apples Einstellungen (Bildschirmzeit, Kaufanfrage) für diesen Kauf wie für jeden anderen."
+   ],
+   [
+    "Dienste anderer Unternehmen",
+    "Das Spiel enthält keine: keine Werbung, keine Statistik, kein soziales Netzwerk. Sein einziger Link nach außen öffnet diese Seite in deinem Browser. Diese Website wird von GitHub Pages gehostet; wie jeder Host erhält GitHub die Verbindungsadresse aller, die sie öffnen. Wir fügen weder Cookies noch Reichweitenmessung hinzu."
+   ],
+   [
+    "Kinder",
+    "PachNeko ahmt einen japanischen Pachinko-Automaten nach, mit Katzen: Es ist ein Glücksspiel ohne echtes Geld. Kugeln kann man nicht mit Geld kaufen und gegen nichts Echtes eintauschen; sie dienen nur im Spiel. Es gibt nichts Echtes zu gewinnen: Die Preise sind Gegenstände im Spiel, für die Katzen. Das Spiel fragt keine Informationen über die spielende Person ab und sammelt keine. Die Altersfreigabe ist die im App Store angegebene."
+   ],
+   [
+    "Deine Daten löschen",
+    "Wenn du das Spiel löschst, wird alles gelöscht, was es gespeichert hat, außer dem Datum des ersten Starts im Schlüsselbund, das verschwindet, wenn das Gerät zurückgesetzt wird. Das Spiel hat keine Taste, um alles zu löschen."
+   ],
+   [
+    "Änderungen",
+    "Wenn das Spiel die Art ändert, wie es mit deinen Daten umgeht, wird diese Seite vorher aktualisiert, mit ihrem Datum."
+   ]
+  ]
+ },
  "pt": {
   "lang": "pt-BR",
   "title": "PachNeko — Suporte",
